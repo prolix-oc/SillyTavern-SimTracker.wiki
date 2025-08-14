@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 Get up and running with Silly Sim Tracker in minutes!
 
 ## Creating Your First Tracker Card
