@@ -1,5 +1,3 @@
-# System Prompts
-
 System prompts tell the AI how to generate tracking data for your tracker cards. A good system prompt is essential for consistent, useful tracking.
 
 ## What is a System Prompt?
